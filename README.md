@@ -1,0 +1,1 @@
+My first major project, program that Count the number of islands on a randomly generated grid
